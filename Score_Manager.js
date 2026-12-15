@@ -44,3 +44,24 @@ for (let i = 0; i < students.length; i++) {
     `Name: ${students[i].name}, Score: ${students[i].score}, Department: ${students[i].Department}`
   );
 }
+
+
+// Number 4: a; Using functions: the average score of all students
+
+function calculateAverageScore(students) {
+  if (students.length === 0) return 0;
+
+  const totalScore = students.reduce((sum, student) => sum + student.score, 0);
+  return totalScore / students.length;
+
+}
+const average = calculateAverageScore(students);
+console.log("Average Score:", average);
+
+// b; •	A function that displays the details of a particular student
+const {name, score, department} = students[3]
+console.log(name);
+console.log(score);
+console.log(department);
+
+// Number 5: ARRAY METHODS:
