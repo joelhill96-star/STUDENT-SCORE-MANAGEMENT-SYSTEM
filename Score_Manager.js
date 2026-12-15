@@ -80,3 +80,7 @@ const passedStudents = students.filter((student) => student.score >= 50); // Fil
 console.log(passedStudents);
 
 // Number 6: 
+students.forEach(({ name: studentName, score: studentScore }) => {
+console.log(studentName);
+console.log(studentScore);
+});
