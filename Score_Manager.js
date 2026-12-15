@@ -80,7 +80,24 @@ const passedStudents = students.filter((student) => student.score >= 50); // Fil
 console.log(passedStudents);
 
 // Number 6: 
-students.forEach(({ name: studentName, score: studentScore }) => {
+students.forEach(({ name: studentName, score: studentScore }) => { // Student names and scores
 console.log(studentName);
 console.log(studentScore);
 });
+
+const passedStudents1 = students.filter((student) => student.score >= 50); //Students who passed
+
+console.log(passedStudents1);
+
+const failedStudents1 = students.filter((student) => student.score < 50); // Students who failed
+
+console.log(failedStudents1);
+
+const totalScore = students.reduce((sum, student) => sum + students.score, 0); //Average Score of the class
+const averageScore = totalScore / students.length;
+
+console.log(`Class Average: ${averageScore}`);
+
+const studentNames2 = students.map((student) => student.name); // List Containing only the students' names
+
+console.log(studentNames);
