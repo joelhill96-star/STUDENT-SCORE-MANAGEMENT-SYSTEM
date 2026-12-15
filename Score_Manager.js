@@ -38,3 +38,9 @@ if (student.score>= 50){   //// Number 2: conditional statements
 }
 });
 
+// Number 3: Using a for loop to go through the students and display their information;
+for (let i = 0; i < students.length; i++) {
+  console.log(
+    `Name: ${students[i].name}, Score: ${students[i].score}, Department: ${students[i].Department}`
+  );
+}
