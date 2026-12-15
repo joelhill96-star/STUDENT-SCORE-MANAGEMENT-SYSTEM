@@ -65,3 +65,18 @@ console.log(score);
 console.log(department);
 
 // Number 5: ARRAY METHODS:
+students.push("Ujunwa") // PUSH Added "Ujunwa" to the END of the Array.
+console.log(students);
+
+students.push({ name: "Ujunwa", score: 75, department: "Computer Science" });
+
+const studentNames = students.map((student) => student.name); // map
+
+console.log(studentNames);
+
+
+const passedStudents = students.filter((student) => student.score >= 50); // Fileter
+
+console.log(passedStudents);
+
+// Number 6: 
